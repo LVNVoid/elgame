@@ -4,7 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://elgame.vercel.app'),
+  metadataBase: new URL('https://el-game.vercel.app'),
   title: {
     default: "ElGame - Retro Game Downloads",
     template: "%s | ElGame"
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "ElGame - Retro Game Downloads",
     description: "Discover and download thousands of retro games from the golden age of gaming.",
-    url: 'https://elgame.vercel.app',
+    url: 'https://el-game.vercel.app',
     siteName: 'ElGame',
     locale: 'en_US',
     type: 'website',

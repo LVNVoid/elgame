@@ -4,7 +4,7 @@ import { Game } from "@/lib/types";
 import { Card, CardContent, CardFooter, CardHeader } from "../ui/card";
 import { Badge } from "../ui/badge";
 import { Button } from "../ui/button";
-import { Download, Gamepad2 } from "lucide-react";
+import { Gamepad2, Info } from "lucide-react";
 
 interface GameCardProps {
     game: Game;
@@ -12,7 +12,7 @@ interface GameCardProps {
 
 export function GameCard({ game }: GameCardProps) {
     return (
-        <Card className="flex flex-col h-full overflow-hidden transition-all hover:ring-2 hover:ring-primary/50 group">
+        <Card className="flex py-0 flex-col h-full overflow-hidden transition-all hover:ring-2 hover:ring-primary/50 group">
             <div className="relative aspect-[3/4] w-full overflow-hidden bg-muted">
                 {game.boxart_url ? (
                     <Image
@@ -24,7 +24,7 @@ export function GameCard({ game }: GameCardProps) {
                     />
                 ) : (
                     <div className="flex h-full w-full items-center justify-center bg-muted text-muted-foreground">
-                        <Gamepad2 className="h-12 w-12 opacity-20" />
+                        <Gamepad2 className="h-12 w-12 opacity-20 animate-pulse" />
                     </div>
                 )}
                 <div className="absolute top-2 right-2">
@@ -53,8 +53,8 @@ export function GameCard({ game }: GameCardProps) {
             <CardFooter className="p-4 pt-0">
                 <Button asChild className="w-full" size="sm">
                     <Link href={`/game/${game.slug}`}>
-                        <Download className="mr-2 h-4 w-4" />
-                        Download
+                        <Info className="mr-2 h-4 w-4" />
+                        Details
                     </Link>
                 </Button>
             </CardFooter>
